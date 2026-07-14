@@ -39,20 +39,9 @@ The screen is built using:
 - `ElevatedButton`
 
 ## 📸 Screenshot
+<img width="702" height="1600" alt="image" src="https://github.com/user-attachments/assets/9fc7f4e3-059d-426b-8195-3bdbe29a03a6" />
 
-> Add your application screenshot here.
 
-Example:
-
-```
-assets/screenshots/login_screen.png
-```
-
-or
-
-```md
-![Login Screen](assets/screenshots/login_screen.png)
-```
 
 ## 🚀 Getting Started
 
