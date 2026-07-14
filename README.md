@@ -39,7 +39,8 @@ The screen is built using:
 - `ElevatedButton`
 
 ## 📸 Screenshot
-<img width="702" height="1600" alt="image" src="https://github.com/user-attachments/assets/9fc7f4e3-059d-426b-8195-3bdbe29a03a6" />
+<img width="702" height="1600" alt="image" src="https://github.com/user-attachments/assets/47993a0f-6d15-4396-8137-3d32a95707be" />
+
 
 
 
